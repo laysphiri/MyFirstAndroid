@@ -1,0 +1,6 @@
+{
+  "name": "RCVB Loans",
+  "description": "Offline-first village bank loan management, document verification, installment collections, WhatsApp receipts, EOD cash reconciliation, and CSV reporting for Reformed Classic Village Bank (RCVB).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
